@@ -1,0 +1,239 @@
+.json-page {
+  display: grid;
+  gap: 0.75rem;
+  width: 100%;
+  min-height: calc(100vh - 140px);
+}
+
+.json-workbench.split {
+  display: grid;
+  grid-template-columns: calc(var(--left-ratio, 0.5) * 100%) 10px 1fr;
+  gap: 0;
+  min-height: calc(100vh - 220px);
+}
+
+.json-workbench.stack {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  min-height: calc(100vh - 220px);
+}
+
+.json-editor,
+.json-tree-wrap {
+  width: 100%;
+  height: 100%;
+  min-height: calc(100vh - 280px);
+  border: 0;
+  resize: none;
+  padding: 0.85rem 1rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  line-height: 1.55;
+  outline: none;
+}
+
+.json-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 68px;
+  z-index: 5;
+}
+
+.json-toolbar-left,
+.json-toolbar-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.json-brand {
+  margin-right: 0.35rem;
+  font-family: "Space Grotesk", "IBM Plex Sans", sans-serif;
+}
+
+.json-btn {
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 0.3rem 0.65rem;
+  font-size: 0.85rem;
+}
+
+.json-btn:hover,
+.json-btn.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.json-btn.ghost {
+  background: transparent;
+}
+
+.json-toolbar-right label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.json-toolbar-right input {
+  width: 3.2rem;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 6px;
+  padding: 0.2rem 0.35rem;
+}
+
+.json-error {
+  color: var(--danger);
+  background: rgba(240, 113, 120, 0.12);
+  border: 1px solid rgba(240, 113, 120, 0.35);
+  border-radius: 10px;
+  padding: 0.55rem 0.8rem;
+  font-size: 0.9rem;
+}
+
+.json-pane {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--bg-elevated);
+  min-height: 280px;
+}
+
+.json-pane-head {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  align-items: center;
+  column-gap: 0.75rem;
+  min-height: 2.65rem;
+  box-sizing: border-box;
+  padding: 0.45rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-soft);
+  font-size: 0.9rem;
+}
+
+.json-pane-title {
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.json-pane-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-width: 0;
+  min-height: 1.75rem;
+}
+
+.json-stats {
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.json-tree-wrap {
+  overflow: auto;
+}
+
+.json-resizer {
+  cursor: col-resize;
+  background: transparent;
+}
+
+.json-resizer:hover {
+  background: rgba(61, 156, 240, 0.35);
+}
+
+.json-tree {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  line-height: 1.55;
+}
+
+.json-tree-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem;
+  min-height: 1.45em;
+}
+
+.json-fold {
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  width: 1.25rem;
+  height: 1.25rem;
+  padding: 0;
+  font-size: 0.7rem;
+  cursor: pointer;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 4px;
+}
+
+.json-fold:hover {
+  color: var(--text);
+  background: var(--accent-soft);
+}
+
+.json-key {
+  color: #7db7ff;
+}
+
+.json-colon,
+.json-bracket {
+  color: var(--muted);
+}
+
+.json-string {
+  color: #9ece6a;
+}
+
+.json-number {
+  color: #ff9e64;
+}
+
+.json-bool {
+  color: #bb9af7;
+}
+
+.json-null {
+  color: #f7768e;
+}
+
+.json-preview {
+  color: var(--muted);
+  margin: 0 0.25rem;
+  font-size: 0.85em;
+}
+
+@media (max-width: 900px) {
+  .json-workbench.split {
+    grid-template-columns: 1fr;
+  }
+
+  .json-resizer {
+    display: none;
+  }
+}

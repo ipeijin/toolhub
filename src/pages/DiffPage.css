@@ -1,0 +1,177 @@
+.diff-page .tool-grid {
+  grid-template-columns: 1fr 1fr;
+}
+
+.diff-page .tool-hero a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.diff-editors {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.diff-col-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.45rem;
+}
+
+.diff-col-head span:first-child {
+  font-weight: 600;
+}
+
+.diff-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.diff-stats .add {
+  color: var(--ok);
+  font-weight: 600;
+}
+
+.diff-stats .remove {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.diff-stats .change {
+  color: #e6b450;
+  font-weight: 600;
+}
+
+.diff-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.diff-side {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+  min-height: 280px;
+}
+
+.diff-side-col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.diff-side-label {
+  flex-shrink: 0;
+  padding: 0.45rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-soft);
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.diff-pane {
+  flex: 1;
+  max-height: min(58vh, 560px);
+  overflow: auto;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.diff-side-row {
+  display: grid;
+  grid-template-columns: 3rem 1fr;
+  min-height: 1.55em;
+  border-bottom: 1px solid rgba(47, 61, 79, 0.35);
+}
+
+.diff-side-row .ln {
+  color: var(--muted);
+  text-align: right;
+  padding: 0 0.5rem;
+  user-select: none;
+  opacity: 0.7;
+  border-right: 1px solid rgba(47, 61, 79, 0.45);
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.diff-side-row .txt {
+  white-space: pre-wrap;
+  word-break: break-all;
+  padding: 0 0.55rem;
+}
+
+.diff-side-row.empty {
+  background: rgba(47, 61, 79, 0.22);
+}
+
+.diff-side-row.empty .txt {
+  opacity: 0.35;
+}
+
+.diff-side-row.focus-remove,
+.diff-side-row.remove:not(.empty) {
+  background: rgba(240, 113, 120, 0.1);
+}
+
+.diff-side-row.focus-add,
+.diff-side-row.add:not(.empty) {
+  background: rgba(62, 207, 142, 0.1);
+}
+
+.diff-side-row.focus-change,
+.diff-side-row.change {
+  background: rgba(230, 180, 80, 0.08);
+}
+
+.diff-del {
+  background: rgba(240, 113, 120, 0.38);
+  color: #ffd6d9;
+  text-decoration: none;
+  border-radius: 2px;
+  padding: 0 0.05em;
+}
+
+.diff-ins {
+  background: rgba(62, 207, 142, 0.38);
+  color: #d6ffe9;
+  text-decoration: none;
+  border-radius: 2px;
+  padding: 0 0.05em;
+}
+
+.diff-placeholder {
+  display: inline-block;
+  min-width: 1ch;
+}
+
+@media (max-width: 900px) {
+  .diff-editors,
+  .diff-side {
+    grid-template-columns: 1fr;
+  }
+
+  .diff-page .tool-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .diff-pane {
+    max-height: 40vh;
+  }
+}

@@ -1,0 +1,435 @@
+.interest-page .interest-hint {
+  margin: 0.85rem 0 0;
+}
+
+.interest-mode-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.interest-mode-scroll .segment {
+  width: max-content;
+  max-width: none;
+}
+
+.interest-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.interest-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 0.1rem;
+}
+
+.interest-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--muted);
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.interest-check:hover {
+  border-color: var(--accent);
+  color: var(--text);
+  background: var(--accent-soft);
+}
+
+.interest-check.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--text);
+  box-shadow: 0 0 0 1px rgba(61, 156, 240, 0.2);
+}
+
+.interest-check input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--accent);
+  flex-shrink: 0;
+}
+
+.interest-check span {
+  font-size: 0.92rem;
+  line-height: 1.2;
+}
+
+.interest-rows {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 0.65rem;
+}
+
+.interest-row {
+  display: grid;
+  grid-template-columns: 4.5rem auto 4.5rem 1fr auto;
+  gap: 0.4rem;
+  align-items: end;
+}
+
+.interest-value-row {
+  grid-template-columns: 8rem 1fr auto;
+}
+
+.interest-cell {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+  min-width: 0;
+}
+
+.interest-cell-label {
+  display: none;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.2;
+}
+
+.interest-range-sep {
+  padding-bottom: 0.55rem;
+  text-align: center;
+}
+
+.interest-row input {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 0.55rem 0.65rem;
+  font-size: 1rem;
+}
+
+.interest-row-del {
+  min-height: 2.5rem;
+  padding-inline: 0.75rem;
+}
+
+.interest-page .actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.interest-calc-btn {
+  min-height: 2.75rem;
+  padding-inline: 1.35rem;
+}
+
+.interest-error {
+  color: #e35d6a;
+  font-size: 0.92rem;
+}
+
+.interest-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.interest-summary > div {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.interest-summary strong {
+  font-size: 1.05rem;
+  word-break: break-all;
+}
+
+.interest-summary .rate,
+.interest-card .rate {
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.interest-inferred-note {
+  margin: 0 0 0.85rem;
+}
+
+.interest-tag {
+  margin-left: 0.35rem;
+  font-size: 0.72rem;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.05rem 0.4rem;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.interest-chart {
+  margin: 0 0 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.interest-chart svg {
+  display: block;
+  width: 100%;
+  height: 140px;
+}
+
+.interest-grid {
+  stroke: var(--line);
+  stroke-width: 0.4;
+}
+
+.interest-line {
+  stroke: var(--accent);
+  stroke-width: 1.2;
+}
+
+.interest-dot {
+  fill: var(--accent);
+}
+
+.interest-chart-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin-top: 0.55rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.interest-table-wrap {
+  max-height: none;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.interest-table {
+  min-width: 36rem;
+}
+
+.interest-table th:first-child,
+.interest-table td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--bg-elevated);
+  box-shadow: 1px 0 0 var(--line);
+}
+
+.interest-table thead th:first-child {
+  background: var(--bg-soft);
+  z-index: 2;
+}
+
+/* 桌面用表格；手机用卡片，避免挤成一团 */
+.interest-cards {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .interest-page .tool-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .interest-page .panel.span-2 {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 720px) {
+  .interest-page .tool-hero h1 {
+    font-size: 1.45rem;
+  }
+
+  .interest-page .tool-hero p {
+    font-size: 0.92rem;
+  }
+
+  .interest-page .panel {
+    padding: 0.9rem 0.95rem 1rem;
+  }
+
+  .interest-page .panel-head {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .interest-page .panel-head h2 {
+    font-size: 1rem;
+  }
+
+  .interest-mode-scroll .segment-item {
+    padding: 0.65rem 1rem;
+    font-size: 0.92rem;
+  }
+
+  .interest-two-col {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .interest-checks {
+    width: 100%;
+  }
+
+  .interest-check {
+    flex: 1 1 calc(50% - 0.25rem);
+    justify-content: center;
+    min-height: 2.6rem;
+    padding: 0.55rem 0.75rem;
+  }
+
+  .interest-cash-row,
+  .interest-value-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.55rem 0.5rem;
+    padding: 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--bg);
+  }
+
+  .interest-cash-row .interest-cell-amount,
+  .interest-value-row .interest-cell-amount {
+    grid-column: 1 / -1;
+  }
+
+  .interest-cash-row .interest-range-sep {
+    display: none;
+  }
+
+  .interest-cell-label {
+    display: block;
+  }
+
+  .interest-row-del {
+    grid-column: 1 / -1;
+    width: 100%;
+    justify-content: center;
+  }
+
+  .interest-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+
+  .interest-summary > div {
+    padding: 0.65rem 0.7rem;
+  }
+
+  .interest-summary strong {
+    font-size: 0.98rem;
+  }
+
+  .interest-chart svg {
+    height: 120px;
+  }
+
+  .interest-chart-labels {
+    font-size: 0.8rem;
+    gap: 0.35rem 0.75rem;
+  }
+
+  .interest-table-wrap {
+    display: none;
+  }
+
+  .interest-cards {
+    display: grid;
+    gap: 0.65rem;
+  }
+
+  .interest-card {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--bg);
+    padding: 0.75rem 0.85rem;
+  }
+
+  .interest-card header {
+    margin-bottom: 0.55rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .interest-card header strong {
+    font-size: 0.98rem;
+  }
+
+  .interest-card dl {
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.45rem 0.75rem;
+  }
+
+  .interest-card dt {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.78rem;
+  }
+
+  .interest-card dd {
+    margin: 0.1rem 0 0;
+    font-size: 0.92rem;
+    word-break: break-all;
+  }
+
+  .interest-actions {
+    position: sticky;
+    bottom: 0.5rem;
+    z-index: 5;
+    margin-top: 1.1rem;
+    padding: 0.65rem;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: rgba(26, 34, 45, 0.92);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  }
+
+  .interest-calc-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .interest-error {
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .interest-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .interest-card dl {
+    grid-template-columns: 1fr;
+  }
+}
