@@ -47,6 +47,8 @@ npm run dev
 
 ## 桌面客户端
 
+安装包在 [GitHub Releases](https://github.com/ipeijin/toolhub/releases)。
+
 同一套 React 界面，用 Tauri 2 包成 Windows、macOS、Linux 桌面应用。打包配置在 `src-tauri/`，三种系统的安装包目标都已打开（`bundle.targets: all`）。在哪一个系统上执行构建，就产出该系统的安装包；不能在 macOS 上直接编出 Windows / Linux 包。
 
 ```bash
